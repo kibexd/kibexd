@@ -1,16 +1,16 @@
 <!-- HEADER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000814,50:001d3d,100:000814&height=200&section=header&text=ENOCK%20KIBE&fontSize=58&fontColor=00f5ff&animation=fadeIn&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20CYBERSECURITY%20ENTHUSIAST&descAlignY=60&descSize=16&descColor=7eb8f7" width="100%"/>
+  <img src="assets/header.svg" alt="Enock Kibe - Software Developer, Business Central, Cybersecurity" width="100%"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=20&pause=1000&color=00F5FF&background=00000000&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Business+Central+%7C+AL+%7C+C%2FAL;Cybersecurity+Enthusiast;Always+Learning%2C+Always+Building" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=8B5CF6&background=00000000&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Business+Central+%7C+AL+%7C+C%2FAL;Cybersecurity+Enthusiast;Always+Learning%2C+Always+Building" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <a href="https://kifee.netlify.app"><img src="https://img.shields.io/badge/Portfolio-kifee.netlify.app-00f5ff?style=flat-square&labelColor=000814&logo=netlify&logoColor=00f5ff" alt="Portfolio"/></a>
-  <a href="https://github.com/kibexd?tab=followers"><img src="https://img.shields.io/github/followers/kibexd?style=flat-square&color=00f5ff&labelColor=000814&label=Followers&logo=github&logoColor=00f5ff" alt="Followers"/></a>
-  <img src="https://komarev.com/ghpvc/?username=kibexd&color=00f5ff&style=flat-square&label=Profile+Views&labelColor=000814" alt="Profile Views"/>
+  <a href="https://kifee.netlify.app"><img src="https://img.shields.io/badge/Portfolio-kifee.netlify.app-818cf8?style=flat-square&labelColor=0b1020&logo=netlify&logoColor=22d3ee" alt="Portfolio"/></a>
+  <a href="https://github.com/kibexd?tab=followers"><img src="https://img.shields.io/github/followers/kibexd?style=flat-square&color=818cf8&labelColor=0b1020&label=Followers&logo=github&logoColor=22d3ee" alt="Followers"/></a>
+  <img src="https://komarev.com/ghpvc/?username=kibexd&color=818cf8&style=flat-square&label=Profile+Views&labelColor=0b1020" alt="Profile Views"/>
 </p>
 
 ---
@@ -138,18 +138,41 @@
 
 ## 📈 GitHub Stats
 
+<!-- Dark theme: tokyonight (indigo/violet, matches the header). Light theme: clean "default"/"github" variants. -->
 <p align="center">
-  <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=kibexd&theme=rose_pine&hide_border=true" alt="GitHub Streak" width="100%"></a>
+  <a href="https://git.io/streak-stats">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=kibexd&theme=tokyonight&hide_border=true&background=00000000">
+      <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=kibexd&theme=default&hide_border=true&background=00000000&ring=6366F1&fire=8B5CF6&currStreakLabel=6366F1">
+      <img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=kibexd&theme=tokyonight&hide_border=true" width="100%">
+    </picture>
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kibexd&theme=rose_pine" alt="Repos per Language" width="49%"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=kibexd&theme=rose_pine" alt="Most Commit Language" width="49%"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kibexd&theme=tokyonight">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kibexd&theme=default">
+    <img alt="Repos per Language" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kibexd&theme=tokyonight" width="49%"/>
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=kibexd&theme=tokyonight">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=kibexd&theme=default">
+    <img alt="Most Commit Language" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=kibexd&theme=tokyonight" width="49%"/>
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kibexd&theme=rose_pine" alt="Stats" width="49%"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=kibexd&theme=rose_pine&utcOffset=3" alt="Productive Time" width="49%"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kibexd&theme=tokyonight">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kibexd&theme=default">
+    <img alt="Stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kibexd&theme=tokyonight" width="49%"/>
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=kibexd&theme=tokyonight&utcOffset=3">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=kibexd&theme=default&utcOffset=3">
+    <img alt="Productive Time" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=kibexd&theme=tokyonight&utcOffset=3" width="49%"/>
+  </picture>
 </p>
 
 <!-- CONTRIBUTION SNAKE -->
@@ -163,5 +186,5 @@
 
 <!-- FOOTER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000814,50:001d3d,100:000814&height=100&section=footer" width="100%"/>
+  <img src="assets/footer.svg" alt="Footer" width="100%"/>
 </p>
