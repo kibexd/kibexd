@@ -1,240 +1,145 @@
-<!-- 🌊 FUTURISTIC HEADER BANNER -->
+<!-- HEADER -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000814,50:001d3d,100:000814&height=200&section=header&text=ENOCK%20KIBE&fontSize=58&fontColor=00f5ff&animation=fadeIn&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20CYBERSECURITY%20ENTHUSIAST&descAlignY=60&descSize=16&descColor=7eb8f7" width="100%"/>
 </p>
 
-<!-- ⌨️ FUTURISTIC TYPING SVG — Orbitron (Tron font) -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=21&pause=800&color=00F5FF&background=00000000&center=true&vCenter=true&width=650&lines=FULL+STACK+DEVELOPER+%F0%9F%9A%80;CYBERSECURITY+ENTHUSIAST+%F0%9F%94%90;OPEN+SOURCE+CONTRIBUTOR+%F0%9F%8C%9F;ALWAYS+LEARNING%2C+ALWAYS+BUILDING+%F0%9F%92%AA;FIND+ME+AT+%E2%86%92+kifee.netlify.app" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=20&pause=1000&color=00F5FF&background=00000000&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Business+Central+%7C+AL+%7C+C%2FAL;Cybersecurity+Enthusiast;Always+Learning%2C+Always+Building" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <a href="https://kifee.netlify.app"><img src="https://img.shields.io/badge/Portfolio-kifee.netlify.app-00f5ff?style=flat-square&labelColor=000814&logo=netlify&logoColor=00f5ff" alt="Portfolio"/></a>
+  <a href="https://github.com/kibexd?tab=followers"><img src="https://img.shields.io/github/followers/kibexd?style=flat-square&color=00f5ff&labelColor=000814&label=Followers&logo=github&logoColor=00f5ff" alt="Followers"/></a>
+  <img src="https://komarev.com/ghpvc/?username=kibexd&color=00f5ff&style=flat-square&label=Profile+Views&labelColor=000814" alt="Profile Views"/>
 </p>
 
 ---
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=30&pause=120&color=00F5FF&center=true&vCenter=true&width=500&height=60&lines=%E2%9A%A1+QUICK+LOOK;%E2%9A%A1+QU%23CK+L%40%40K;%E2%9A%A1+QU1CK+L00K;%E2%9A%A1+QU%5BCK+L%3F%3FK;%E2%9A%A1+QUICK+LOOK" alt="Glitch QUICK LOOK" />
-</p>
-
-<p align="center"><b>🌐 Frontend</b></p>
-<p align="center">
-  <img alt="HTML5" src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white">
-  <img alt="CSS3" src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white">
-  <img alt="JavaScript" src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E">
-  <img alt="React" src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB">
-  <img alt="Webflow" src="https://img.shields.io/badge/Webflow-%2300B0FF.svg?style=for-the-badge&logo=webflow&logoColor=white">
-  <img alt="WordPress" src="https://img.shields.io/badge/WordPress-%2321759B?style=for-the-badge&logo=wordpress&logoColor=white">
-  <img alt="Nicepage" src="https://img.shields.io/badge/Nicepage-%234CAF50.svg?style=for-the-badge&logoColor=white">
-  <img alt="Plasmic" src="https://img.shields.io/badge/Plasmic-%23007BFF.svg?style=for-the-badge&logoColor=white">
-</p>
-
-<p align="center"><b>⚙️ Backend & Databases</b></p>
-<p align="center">
-  <img alt="NodeJS" src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white">
-  <img alt="Python" src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54">
-  <img alt="Java" src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white">
-  <img alt="MySQL" src="https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white">
-</p>
-
-<p align="center"><b>🔒 Security & OS</b></p>
-<p align="center">
-  <img alt="Kali" src="https://img.shields.io/badge/Kali-268BEE?style=for-the-badge&logo=kalilinux&logoColor=white">
-  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black">
-  <img alt="ParrotOS" src="https://img.shields.io/badge/ParrotOS-556191?style=for-the-badge&logo=parrotos&logoColor=white">
-  <img alt="Red Hat" src="https://img.shields.io/badge/Red%20Hat-EE0000?style=for-the-badge&logo=redhat&logoColor=white">
-</p>
-
-<p align="center"><b>🎨 Design & Creative</b></p>
-<p align="center">
-  <img alt="Figma" src="https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white">
-  <img alt="Adobe Photoshop" src="https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white">
-  <img alt="Adobe Lightroom Classic" src="https://img.shields.io/badge/Adobe%20Lightroom%20Classic-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom%20Classic&logoColor=white">
-</p>
-
-<p align="center"><b>🛠️ Tools & Productivity</b></p>
-<p align="center">
-  <img alt="Git" src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white">
-  <img alt="Notion" src="https://img.shields.io/badge/Notion-%23000000?style=for-the-badge&logo=notion&logoColor=white">
-  <img alt="AppFlowy" src="https://img.shields.io/badge/AppFlowy-000000?style=for-the-badge&logo=appflowy&logoColor=white">
-  <img alt="Nextcloud" src="https://img.shields.io/badge/Nextcloud-0082C9?style=for-the-badge&logo=nextcloud&logoColor=white">
-  <img alt="AL" src="https://img.shields.io/badge/AL%20Language-%2343853D.svg?style=for-the-badge&logoColor=white">
-</p>
-
----
+## 🧰 Tech Stack
 
 <table width="100%">
-
-  <!-- 🎨 FRONTEND -->
   <tr>
-    <td colspan="2" align="center">
-      <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=17&pause=150&color=00F5FF&center=true&vCenter=true&width=500&height=40&lines=%F0%9F%8E%A8+Frontend+Development;%F0%9F%8E%A8+Fr0nt3nd+D3v3l0pm3nt;%F0%9F%8E%A8+Fr%23nt%40nd+Dev;%F0%9F%8E%A8+Frontend+Development" alt="Frontend Development" />
+    <td width="20%" align="center"><b>🌐 Frontend</b></td>
+    <td>
+      <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white">
+      <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white">
+      <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E">
+      <img alt="React" src="https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61DAFB">
+      <img alt="Webflow" src="https://img.shields.io/badge/Webflow-146EF5?style=flat-square&logo=webflow&logoColor=white">
+      <img alt="WordPress" src="https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white">
+      <img alt="Nicepage" src="https://img.shields.io/badge/Nicepage-4CAF50?style=flat-square">
+      <img alt="Plasmic" src="https://img.shields.io/badge/Plasmic-007BFF?style=flat-square">
     </td>
   </tr>
   <tr>
-    <td width="50%">
-      <img src="https://raw.githubusercontent.com/kibexd/Gifs-and-Images-/refs/heads/main/Front-End.gif" alt="Frontend GIF" width="100%">
-    </td>
-    <td width="50%" valign="top">
-      <ul>
-        <li>🟧 HTML5</li>
-        <li>🟦 CSS3</li>
-        <li>🟨 JavaScript (ES6+)</li>
-        <li>⚛️ React</li>
-        <li>📱 Responsive Design</li>
-        <li>🔧 Toodl</li>
-        <li>🌐 Weweb</li>
-        <li>🖼️ Nicepage</li>
-        <li>📝 WordPress</li>
-      </ul>
-    </td>
-  </tr>
-
-  <!-- ⚙️ BACKEND -->
-  <tr>
-    <td colspan="2" align="center">
-      <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=17&pause=150&color=00F5FF&center=true&vCenter=true&width=500&height=40&lines=%E2%9A%99%EF%B8%8F+Backend+Development;%E2%9A%99%EF%B8%8F+B4ckEnd+D3v3l0pm3nt;%E2%9A%99%EF%B8%8F+B%40ck3nd+D3v;%E2%9A%99%EF%B8%8F+Backend+Development" alt="Backend Development" />
+    <td align="center"><b>⚙️ Backend &amp; Databases</b></td>
+    <td>
+      <img alt="Node.js" src="https://img.shields.io/badge/Node.js-6DA55F?style=flat-square&logo=node.js&logoColor=white">
+      <img alt="Python" src="https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54">
+      <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white">
+      <img alt="AL" src="https://img.shields.io/badge/AL-43853D?style=flat-square">
+      <img alt="C/AL" src="https://img.shields.io/badge/C%2FAL-0078D4?style=flat-square">
+      <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white">
+      <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white">
+      <img alt="Supabase" src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white">
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <ul>
-        <li>🟩 Node.js</li>
-        <li>🐍 Python (Django / Flask)</li>
-        <li>☕ Java (Spring Boot)</li>
-        <li>🔗 REST APIs</li>
-        <li>🗄️ Databases (SQL)</li>
-      </ul>
-    </td>
-    <td width="50%">
-      <img src="https://raw.githubusercontent.com/kibexd/Gifs-and-Images-/refs/heads/main/Back-End.gif" alt="Backend GIF" width="100%">
-    </td>
-  </tr>
-
-  <!-- 🖥️ IT SPECIALIST -->
-  <tr>
-    <td colspan="2" align="center">
-      <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=17&pause=150&color=00F5FF&center=true&vCenter=true&width=500&height=40&lines=%F0%9F%96%A5%EF%B8%8F+IT+Specialist;%F0%9F%96%A5%EF%B8%8F+1T+Sp3c14l1st;%F0%9F%96%A5%EF%B8%8F+%23T+Sp%40c14l%23st;%F0%9F%96%A5%EF%B8%8F+IT+Specialist" alt="IT Specialist" />
+    <td align="center"><b>🔒 Security &amp; OS</b></td>
+    <td>
+      <img alt="Kali" src="https://img.shields.io/badge/Kali-268BEE?style=flat-square&logo=kalilinux&logoColor=white">
+      <img alt="ParrotOS" src="https://img.shields.io/badge/ParrotOS-556191?style=flat-square&logo=parrotsecurity&logoColor=white">
+      <img alt="Omarchy" src="https://img.shields.io/badge/Omarchy-1793D1?style=flat-square&logo=archlinux&logoColor=white">
+      <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black">
+      <img alt="Red Hat" src="https://img.shields.io/badge/Red%20Hat-EE0000?style=flat-square&logo=redhat&logoColor=white">
     </td>
   </tr>
   <tr>
-    <td width="50%">
-      <img src="https://raw.githubusercontent.com/kibexd/Gifs-and-Images-/refs/heads/main/IT%20Specialist.gif" alt="IT Specialist GIF" width="100%">
-    </td>
-    <td width="50%" valign="top">
-      <ul>
-        <li>🔧 Troubleshooting (Hardware &amp; Software)</li>
-        <li>🌐 Networking (TCP/IP, LAN/WAN)</li>
-        <li>🛡️ System Administration (Windows/Linux)</li>
-        <li>🤝 Technical Support</li>
-      </ul>
-    </td>
-  </tr>
-
-  <!-- 🔒 CYBERSECURITY -->
-  <tr>
-    <td colspan="2" align="center">
-      <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=17&pause=150&color=00F5FF&center=true&vCenter=true&width=500&height=40&lines=%F0%9F%94%92+Cybersecurity;%F0%9F%94%92+Cyb3rs3cur1ty;%F0%9F%94%92+Cyb%40r%23%40cur1ty;%F0%9F%94%92+Cybersecurity" alt="Cybersecurity" />
+    <td align="center"><b>🎨 Design</b></td>
+    <td>
+      <img alt="Figma" src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white">
+      <img alt="Photoshop" src="https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white">
+      <img alt="Lightroom" src="https://img.shields.io/badge/Lightroom-31A8FF?style=flat-square&logo=adobelightroom&logoColor=white">
+      <img alt="Blender" src="https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white">
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <ul>
-        <li>🛡️ Network Security</li>
-        <li>🎯 Ethical Hacking</li>
-        <li>🔍 Penetration Testing</li>
-        <li>📋 Security Auditing</li>
-        <li>🚨 Incident Response</li>
-      </ul>
+    <td align="center"><b>🛠️ Tools</b></td>
+    <td>
+      <img alt="Git" src="https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white">
+      <img alt="Postman" src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white">
+      <img alt="Notion" src="https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white">
+      <img alt="AppFlowy" src="https://img.shields.io/badge/AppFlowy-000000?style=flat-square">
+      <img alt="Nextcloud" src="https://img.shields.io/badge/Nextcloud-0082C9?style=flat-square&logo=nextcloud&logoColor=white">
     </td>
-    <td width="50%">
-      <img src="https://raw.githubusercontent.com/kibexd/Gifs-and-Images-/refs/heads/main/cybersecurity.gif" alt="Cybersecurity GIF" width="100%">
-    </td>
-  </tr>
-
-  <!-- 📊 MS BUSINESS CENTRAL -->
-  <tr>
-    <td colspan="2" align="center">
-      <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=17&pause=150&color=00F5FF&center=true&vCenter=true&width=500&height=40&lines=%F0%9F%93%8A+MS+Business+Central;%F0%9F%93%8A+M%24+Bu%24in3ss+C3ntr4l;%F0%9F%93%8A+M%23+Busin3ss+Centr4l;%F0%9F%93%8A+MS+Business+Central" alt="MS Business Central" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <img src="https://raw.githubusercontent.com/kibexd/Gifs-and-Images-/refs/heads/main/MS-BC%20Developer.gif" alt="MS Business Central GIF" width="100%">
-    </td>
-    <td width="50%" valign="top">
-      <ul>
-        <li>📜 AL Programming Language</li>
-        <li>🏗️ C/SIDE Development</li>
-        <li>🔌 Extensions Development</li>
-        <li>📈 Reporting &amp; Business Intelligence</li>
-        <li>🔄 DONAV to Business Central Migration</li>
-        <li>🤖 AI Integration with Business Central</li>
-        <li>🔗 API Testing with Postman</li>
-        <li>🧪 CRUD Operations Testing</li>
-      </ul>
-    </td>
-  </tr>
-
-  <!-- 🛠️ SOFTWARE DEVELOPMENT -->
-  <tr>
-    <td colspan="2" align="center">
-      <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=17&pause=150&color=00F5FF&center=true&vCenter=true&width=500&height=40&lines=%F0%9F%9B%A0%EF%B8%8F+Software+Development;%F0%9F%9B%A0%EF%B8%8F+S0ftw4r3+D3v3l0pm3nt;%F0%9F%9B%A0%EF%B8%8F+S%40ftw%40r3+D3v;%F0%9F%9B%A0%EF%B8%8F+Software+Development" alt="Software Development" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <ul>
-        <li>🔄 Agile Methodologies</li>
-        <li>📦 Version Control (Git)</li>
-        <li>🧪 Testing (Unit, Integration)</li>
-        <li>🧠 Problem Solving</li>
-      </ul>
-    </td>
-    <td width="50%">
-      <img src="https://raw.githubusercontent.com/kibexd/Gifs-and-Images-/refs/heads/main/software%20Dev.gif" alt="Software Dev GIF" width="100%">
-    </td>
-  </tr>
-
-  <!-- 🗄️ DATABASE MANAGEMENT -->
-  <tr>
-    <td colspan="2" align="center">
-      <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=17&pause=150&color=00F5FF&center=true&vCenter=true&width=500&height=40&lines=%F0%9F%97%84%EF%B8%8F+Database+Management;%F0%9F%97%84%EF%B8%8F+D4t4b4s3+M4n4g3m3nt;%F0%9F%97%84%EF%B8%8F+D%40tab%40s3+M%40n%40g;%F0%9F%97%84%EF%B8%8F+Database+Management" alt="Database Management" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <img src="https://raw.githubusercontent.com/kibexd/Gifs-and-Images-/refs/heads/main/DB%20Management.gif" alt="DB Management GIF" width="100%">
-    </td>
-    <td width="50%" valign="top">
-      <ul>
-        <li>🐬 SQL — MySQL</li>
-        <li>📦 SQL via NAV &amp; Business Central</li>
-        <li>🔶 Oracle (Basics)</li>
-        <li>⚡ Supabase</li>
-        <li>🍃 NoSQL — MongoDB</li>
-        <li>📐 Database Design</li>
-        <li>🔍 Query Optimization</li>
-      </ul>
-    </td>
-  </tr>
-
-</table>
-
----
-
-<!-- 📊 STATS SECTION -->
-<table width="100%">
-  <tr>
-    <td><a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=kibexd&theme=rose_pine&hide_border=true" alt="GitHub Streak" width="100%"></a></td>
-    <td><a href="https://github.com/kibexd/First-Repo/blob/main/coder.gif"><img src="https://raw.githubusercontent.com/kibexd/Gifs-and-Images-/refs/heads/main/monkey.gif" alt="Coder GIF" width="100%"></a></td>
   </tr>
 </table>
 
 ---
 
-<!-- 📈 CONTRIBUTION METRICS -->
-<h3 align="center">📈 Contribution Metrics</h3>
+## 🎯 What I Do
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🌐 Frontend</h4>
+      HTML5 · CSS3 · JavaScript (ES6+) · React<br>
+      Responsive Design · WordPress · Nicepage · Toddl · WeWeb
+    </td>
+    <td width="50%" valign="top">
+      <h4>⚙️ Backend</h4>
+      Node.js · Python (Django / Flask) · Java (Spring Boot)<br>
+      AL · C/AL · REST APIs · SQL
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h4>📊 Microsoft Business Central</h4>
+      AL &amp; Extensions Development · C/AL &amp; C/SIDE<br>
+      Reporting &amp; Business Intelligence<br>
+      AI Integration · API Testing with Postman · CRUD Testing
+    </td>
+    <td valign="top">
+      <h4>🔄 Navision → Business Central Conversion</h4>
+      C/AL to AL code conversion<br>
+      Object &amp; table-extension remodelling (customizations → extensions)<br>
+      Data migration &amp; upgrade codeunits<br>
+      Version-to-version upgrade &amp; cloud migration<br>
+      Post-migration testing &amp; validation
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h4>🔒 Cybersecurity</h4>
+      Network Security · Ethical Hacking · Penetration Testing<br>
+      Security Auditing · Incident Response
+    </td>
+    <td valign="top">
+      <h4>🖥️ IT Specialist</h4>
+      Troubleshooting (Hardware &amp; Software) · Networking (TCP/IP, LAN/WAN)<br>
+      System Administration (Windows / Linux) · Technical Support
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h4>🗄️ Database Management</h4>
+      MySQL · MongoDB · Oracle (Basics) · Supabase<br>
+      SQL via NAV &amp; Business Central · Database Design · Query Optimization
+    </td>
+    <td valign="top">
+      <h4>🧩 Software Development</h4>
+      Agile · Git &amp; Version Control<br>
+      Unit &amp; Integration Testing · Problem Solving
+    </td>
+  </tr>
+</table>
+
+---
+
+## 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kibexd&theme=rose_pine" alt="Profile Details" width="100%"/>
+  <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=kibexd&theme=rose_pine&hide_border=true" alt="GitHub Streak" width="100%"></a>
 </p>
 
 <p align="center">
@@ -247,19 +152,7 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=kibexd&theme=rose_pine&utcOffset=3" alt="Productive Time" width="49%"/>
 </p>
 
----
-
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=kibexd&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views"/>
-  <img src="https://img.shields.io/github/followers/kibexd?style=for-the-badge&color=00f5ff&labelColor=000814&label=FOLLOWERS&logo=github&logoColor=00f5ff" alt="Followers"/>
-</p>
-
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=kibexd&theme=react)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
----
-
-<!-- 🐍 CONTRIBUTION SNAKE -->
-<h3 align="center">🐍 Watch my contributions get eaten!</h3>
+<!-- CONTRIBUTION SNAKE -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kibexd/kibexd/output/github-snake-dark.svg" />
@@ -268,52 +161,7 @@
   </picture>
 </p>
 
----
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
-    <a href="https://developer.android.com" target="_blank" rel="noreferrer"> 
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> 
-    </a> 
-    <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> 
-        <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> 
-    </a> 
-    <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> 
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> 
-    </a> 
-    <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> 
-        <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> 
-    </a> 
-    <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> 
-        <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> 
-    </a> 
-    <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> 
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> 
-    </a> 
-    <a href="https://www.java.com" target="_blank" rel="noreferrer"> 
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> 
-    </a> 
-    <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> 
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> 
-    </a> 
-    <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> 
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> 
-    </a> 
-    <a href="https://nodejs.org" target="_blank" rel="noreferrer"> 
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> 
-    </a> 
-    <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> 
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> 
-    </a> 
-    <a href="https://www.python.org" target="_blank" rel="noreferrer"> 
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> 
-    </a> 
-    <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> 
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> 
-    </a> 
-</p>
-
-<!-- 🌊 FOOTER WAVE -->
+<!-- FOOTER -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000814,50:001d3d,100:000814&height=100&section=footer" width="100%"/>
 </p>
