@@ -8,7 +8,8 @@
 </p>
 
 <p align="center">
-  <a href="https://kifee.netlify.app"><img src="https://img.shields.io/badge/Portfolio-kifee.netlify.app-818cf8?style=flat-square&labelColor=0b1020&logo=netlify&logoColor=22d3ee" alt="Portfolio"/></a>
+  <a href="https://kife254.netlify.app"><img src="https://img.shields.io/badge/Portfolio-kife254.netlify.app-818cf8?style=flat-square&labelColor=0b1020&logo=netlify&logoColor=22d3ee" alt="Portfolio"/></a>
+  <a href="https://kifee.netlify.app"><img src="https://img.shields.io/badge/Archived-kifee.netlify.app-6b7280?style=flat-square&labelColor=1f2937&logo=netlify&logoColor=9ca3af" alt="Archived portfolio"/></a>
   <a href="https://github.com/kibexd?tab=followers"><img src="https://img.shields.io/github/followers/kibexd?style=flat-square&color=818cf8&labelColor=0b1020&label=Followers&logo=github&logoColor=22d3ee" alt="Followers"/></a>
   <img src="https://komarev.com/ghpvc/?username=kibexd&color=818cf8&style=flat-square&label=Profile+Views&labelColor=0b1020" alt="Profile Views"/>
 </p>
